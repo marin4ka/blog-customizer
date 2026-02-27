@@ -55,6 +55,7 @@ export const ArticleParamsForm = (props: ArticleParamsFormProps) => {
 	const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
 		event.preventDefault();
 		props.onChange(formState);
+		setIsOpen(false);
 	};
 
 	const handleFieldChange = (
